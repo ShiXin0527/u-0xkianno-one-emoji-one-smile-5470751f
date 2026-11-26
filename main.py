@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""One emoji, one smile, a make.fun entry."""
+"""One emoji, one smile, a make.fun entry.
+
+Run it and it prints the emoji. One emoji, that's the whole bit.
+"""
 
 EMOJI = "😊"
 
